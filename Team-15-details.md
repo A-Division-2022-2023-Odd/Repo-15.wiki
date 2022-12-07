@@ -9,11 +9,11 @@
 **CONTACT NUMBER**: 7676860440  
 
 2) 
-**NAME**: RAHUL B ANCHATGERI
-**SRN** : 01fe22bcv004
-**ROLL NO.** 104
-**BRANCH** : CIVIL
-**EMAIL ID**: 01fe22bcv004@kletech.ac.in
+**NAME**: RAHUL B ANCHATGERI  
+**SRN** : 01fe22bcv004  
+**ROLL NO.** 104  
+**BRANCH** : CIVIL  
+**EMAIL ID**: 01fe22bcv004@kletech.ac.in  
 **CONTACT NUMBER**: 6366955946  
 
 3) 
@@ -29,5 +29,5 @@
 **SRN** : 01fe22bcv020  
 **ROLL NO.** 119  
 **BRANCH**: CIVIL 
-**EMAIL ID** 01fe22bcv020@kletech.ac.in
+**EMAIL ID** 01fe22bcv020@kletech.ac.in  
 **CONTACT NUMBER**: 8174056576
