@@ -11,3 +11,7 @@ Sorting Machines are used to separate things into predetermined ways. Sorting Ma
 
 **Advantage over labor**: Sorting machine reduces a lot of labor costs for companies, while also speeding up their work and making it easier for them to manage stored goods. In addition, companies do not need to spend more time on sorting work and can place their efforts on other tasks.
 
+![image](https://user-images.githubusercontent.com/119517550/207386587-559577bb-b356-4fb2-bf92-cd65c6012fd7.png)
+
+
+
