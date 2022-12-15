@@ -14,4 +14,12 @@ Sorting is also done using sensors, such as optical sensors. In this the dry fru
 
 Root sorter:
 The dry fruit roller grader is a heavy duty industrial machine for sorting numerous size of standardized product. The root sorting rollers achieve a transportation with noise reducing elements and soft handling of the produce.
-The root sorting machine is normally designed for separation of 5 different vegetable sizes
+The root sorting machine is normally designed for separation of 5 different vegetable sizes, with the variance of 9 to 90mm . The root sorting size and the speed of transport are mechanically and electrically adjustable, so that the performance and the quality  accommodate variations in the harvest 
+
+Silver remover(Roller sorter):
+The vegetable silver remover can clean the dry fruits from unwanted remnants or pieces. The silver remover will continually distribute over the entire width of the unit and discharge the smaller slices vertically down. The advantage of this sorter is that it can be adapted and adjusted during continued production. The roller adjustment is centrally controlled to ensure equal distancing throughout the unit.
+The new generation silver removers are very easy to maintain ,the roller can be adjusted during the production process and no water is needed for cooling  and lubricating the bearings. All the separation rollers have the same rotation direction and are equipped with spirals. This creates a good product distribution, which is very important in achieving a good sorting quality. The waste can be disposed of underneath the machine. A spray tube is mounted above the rollers for the removal of any sticking parts.
+
+Some videos related to sorting and grading are:
+https://youtu.be/gn11wIDuBqY 
+
