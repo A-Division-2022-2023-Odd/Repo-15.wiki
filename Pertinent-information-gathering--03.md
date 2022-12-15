@@ -22,4 +22,5 @@ The new generation silver removers are very easy to maintain ,the roller can be 
 
 Some videos related to sorting and grading are:
 https://youtu.be/gn11wIDuBqY 
-
+https://youtu.be/vxff_CnvPek
+https://youtu.be/vJ0_sAZ-zek
