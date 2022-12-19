@@ -20,4 +20,5 @@ A sorting machine sorts grain, food, and plastic, assisting you with meeting foo
 
 The food industry demands better sorting system as the size and quality of the food item are main factors that decide the cost of the respective product. 
 
-
+link;
+ https://youtu.be/w7aShvR9CFM
