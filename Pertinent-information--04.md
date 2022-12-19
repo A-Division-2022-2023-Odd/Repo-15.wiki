@@ -14,3 +14,9 @@ An IR sensor has two small LED indicators – one for power, which is ON the ent
 
 ON (Active) when it detects an object
 OFF (Inactive) when it doesn’t detect any object.
+Circuit Diagram for IR Motion Sensor Module
+The schematic diagram of the IR Motion sensor is shown below. The schematic itself is very simple and needs a handful of generic components to build. If you don't have a prebuilt module on hand but still want to test your project, the schematic below will come in handy.
+
+IR Sensor Module Circuit Diagram
+
+In the schematic, we have an IR LED as Transmitter and the Photodiode as a Receiver. If an object is in front of the sensor, the reflected light from the object is received by the photodiode, and depending upon the intensity we can determine how far or how close the object is. In the schematic, you can also find an LM358 Op-Amp which is doing all the comparison work and generating the output. Other than that, there is a potentiometer that can be used to adjust the sensitivity of the IR Sensor module or the triggering distance for this module.
