@@ -1,4 +1,6 @@
 
+![](https://cdn11.bigcommerce.com/s-yo2n39m6g3/images/stencil/1280x1280/products/393/1062/HTB1bkifNpXXXXaSXVXXq6xXFXXXq__18098.1517840609.jpg?c=2?imbypass=on)
+
 https://youtu.be/ejy05sPXkZs
 An infrared (IR) sensor a proximity sensor, or a ‘nearness’ sensor that senses whether there is an object near it or not. The IR stands for Infrared sensor. Infrared is the light out of our visible spectrum.
 Working of an IR Sensor
