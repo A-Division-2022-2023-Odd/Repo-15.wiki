@@ -19,6 +19,9 @@ The root sorting machine is normally designed for separation of 5 different vege
 Silver remover(Roller sorter):
 The vegetable silver remover can clean the dry fruits from unwanted remnants or pieces. The silver remover will continually distribute over the entire width of the unit and discharge the smaller slices vertically down. The advantage of this sorter is that it can be adapted and adjusted during continued production. The roller adjustment is centrally controlled to ensure equal distancing throughout the unit.
 The new generation silver removers are very easy to maintain ,the roller can be adjusted during the production process and no water is needed for cooling  and lubricating the bearings. All the separation rollers have the same rotation direction and are equipped with spirals. This creates a good product distribution, which is very important in achieving a good sorting quality. The waste can be disposed of underneath the machine. A spray tube is mounted above the rollers for the removal of any sticking parts.
+![image](https://user-images.githubusercontent.com/119518612/208341822-34ad518f-84d5-4782-9e3a-9867f918e9d5.png)
+
+
 
 Some videos related to sorting and grading are:
 https://youtu.be/gn11wIDuBqY 
