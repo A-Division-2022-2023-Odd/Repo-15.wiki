@@ -22,7 +22,7 @@ A dry processing and packaging industry requires a machine which sorts and grade
 |16|Should the machine indicate after end of each cycle?|yes|function|
 |17|How many cycles should the machine complete on one go?|5-10 cycles|function,constraint|
 |18|Should the machine indicate when the input capacity is full?|yes|function|
-|19|Should it be of less maintainance?|yes|objective|
+|19|Should it be of less maintenance?|yes|objective|
 |20|What type of product should it sort?|it should sort dry fruits|function|
 |21|How many types or size should it sort?|it should sort into small, meduim, large sizes|function|
 |22|should it count the dryfruits sorted in each size?|yes|function|
