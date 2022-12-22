@@ -65,7 +65,7 @@ Design an automatic dry fruit sorting machine which is portable, durable and sor
 
 |sno|Functions|
 |1|Machine should sort dry fruits|
-|2|It should sort into |
+|2|It should sort into large, medium, small |
 |3| indication on switching|
 |4| indication after completion|
 |5|Dehydration|
