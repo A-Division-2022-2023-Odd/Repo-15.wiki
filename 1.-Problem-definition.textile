@@ -66,10 +66,10 @@ Design an opaque, automatic gooseberries sorting machine which is portable, dura
 |1|Machine should sort Gooseberries|
 |2|It should sort into large, medium, small size |
 |3| indication on switching|
-|4| Dehydration|
-|5| Indication after completion of cycle|
-|6|count the gooseberries|   
-
+|4|Counting the number gooseberries fallen in each container through sensor|
+|5|Displaying the number of gooseberries in each container|
+|6|Indication after completion of each cycle|
+|7|Indication on switching off|
 
 **Problem definition 1.3**   
 
