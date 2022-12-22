@@ -16,12 +16,12 @@
 
 **2.2Function tree**   
 
-![image](https://user-images.githubusercontent.com/119517550/209155511-1b7f9298-c6b1-4a4b-ae8c-e1a81eb3735c.png)
+![image (2)](https://user-images.githubusercontent.com/119517550/209156937-5b404fab-8156-4c20-a3cc-a7806a24dab0.png)
 
 
 **2.3 Functional clustering**   
+![image](https://user-images.githubusercontent.com/119517550/209156899-acf11198-24be-4037-9ff5-5663c0d9d04d.png)
 
-![image](https://user-images.githubusercontent.com/119517550/209155878-8b27427c-0ff8-48da-91a6-32b57c50b7b2.png)
 
 
 
