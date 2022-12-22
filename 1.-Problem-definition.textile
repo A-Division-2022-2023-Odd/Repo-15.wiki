@@ -6,7 +6,7 @@ A dry processing and packaging industry requires a machine which sorts and grade
 |Sl.no.|     Questions    |   Answer  |  objective/function/constraint|
 |1     |Should the machine be automatic or semiautomatic?| automatic| function, objective|
 |2| Should the machine be potable?|portable|objective|
-|3|What is the expected weight of the machine?|Not heavy|constraint|
+|3|What is the expected weight of the machine?|4kg|constraint|
 |4|What should be the dimensions of the machine?|2ft*2ft*2ft| constraint|
 |5|Should the machine be transparent, translucent or opaque?|opaque|objective|
 |6|Should the machine dry/dehydrate the dry fruits?|yes|function|
