@@ -29,3 +29,9 @@
 
 
 ![image](https://user-images.githubusercontent.com/119517550/215691076-efdeeae9-faac-4a98-a254-431f0f92e2b7.png)
+
+
+
+# 3D Model
+![image](https://user-images.githubusercontent.com/119588255/215828219-6c7e5ba1-bb5c-4552-ac4b-bf3c40032c8e.png)
+
