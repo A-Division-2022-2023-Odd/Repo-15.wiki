@@ -12,6 +12,7 @@
 
 2. Arduino object counter   
 
+![Arduino and counting circuit diagram](https://user-images.githubusercontent.com/119518612/215821790-f7bc85b7-81ea-4066-b322-8b485e5b7307.png)
 
 .   
 
