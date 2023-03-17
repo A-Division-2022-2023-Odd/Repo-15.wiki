@@ -33,18 +33,16 @@
 
 
 # 3D Model
-![image](https://user-images.githubusercontent.com/119588255/215828219-6c7e5ba1-bb5c-4552-ac4b-bf3c40032c8e.png)    
+![image](https://user-images.githubusercontent.com/119588255/215828219-6c7e5ba1-bb5c-4552-ac4b-bf3c40032c8e.png)      
+
+
+![image (9)](https://user-images.githubusercontent.com/119517550/225983108-f2ed4047-a8c6-4e1c-be7c-6e0d3c38525a.png)
 
 
 
-https://autode.sk/3YasvMY     
 
+![image](https://user-images.githubusercontent.com/119517550/225980871-98683c4f-7570-401e-8199-cc6c939dcbe6.png)
 
-https://autode.sk/3WUpM9p   
-
-
-
-https://autode.sk/3YeaDkg
 
 
 
